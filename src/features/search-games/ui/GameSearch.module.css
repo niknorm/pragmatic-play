@@ -1,0 +1,50 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.icon {
+  position: absolute;
+  left: 8px;
+
+  width: 16px;
+  height: 16px;
+
+  pointer-events: none;
+}
+
+.input {
+  height: 40px;
+  width: 356px;
+  padding: 8px 40px;
+  border: 1px solid #ba8e47;
+  border-radius: 6px;
+  background: #1f1f1f;
+  outline: none;
+  color: white;
+  cursor: pointer;
+}
+
+.button {
+  width: 94px;
+  height: 40px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: #f0da7d;
+  cursor: pointer;
+}
+
+.search {
+  width: 20px;
+  height: 20px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}

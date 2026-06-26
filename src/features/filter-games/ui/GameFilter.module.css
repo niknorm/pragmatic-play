@@ -1,0 +1,29 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.label {
+  font-size: 14px;
+  color: white;
+}
+
+.select {
+  width: 140px;
+  height: 40px;
+
+  margin-left: 100px;
+
+  border: 1px solid #ccc;
+  border-radius: 4px;
+
+  padding: 6px 10px;
+
+  background: #1f1f1f;
+
+  cursor: pointer;
+  outline: none;
+  border: 1px solid #ba8e47;
+  color: white;
+}
